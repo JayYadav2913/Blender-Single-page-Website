@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VORTEX — Control the Storm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-brand">VORTEX</div>
+    <div id="loader-bar-wrap"><div id="loader-bar"></div></div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <!-- Fixed Header -->
+  <header class="site-header">
+    <nav>
+      <span class="nav-logo">VORTEX</span>
+      <ul class="nav-links">
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Technology</a></li>
+        <li><a href="#">Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero: Standalone 100vh -->
+  <section class="hero-standalone" id="hero">
+    <div class="hero-inner">
+      <span class="hero-label">001 / Next Generation Blending</span>
+      <h1 class="hero-heading">
+        <span class="word">CONTROL</span>
+        <span class="word">THE</span>
+        <span class="word">STORM</span>
+      </h1>
+      <p class="hero-tagline">The world's most powerful home blender.<br>Engineered without compromise.</p>
+      <div class="scroll-indicator">
+        <span class="scroll-text">Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Canvas (fixed, full viewport) -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- Dark Overlay (fixed) -->
+  <div id="dark-overlay"></div>
+
+  <!-- Marquee (fixed) -->
+  <div class="marquee-wrap" id="marquee-wrap">
+    <div class="marquee-text">BLEND ANYTHING &nbsp;·&nbsp; ANYWHERE &nbsp;·&nbsp; EVERY TIME &nbsp;·&nbsp; VORTEX &nbsp;·&nbsp; BLEND ANYTHING &nbsp;·&nbsp; ANYWHERE &nbsp;·&nbsp; EVERY TIME &nbsp;·&nbsp; VORTEX &nbsp;·&nbsp; BLEND ANYTHING &nbsp;·&nbsp; ANYWHERE &nbsp;·</div>
+  </div>
+
+  <!-- Scroll Container: 950vh -->
+  <div id="scroll-container">
+
+    <!-- Section 1: Power -->
+    <section class="scroll-section section-content align-left"
+             data-enter="18" data-leave="33" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">002 / Power</span>
+        <h2 class="section-heading">Unleash<br>2000 Watts</h2>
+        <p class="section-body">Variable-speed induction motor delivers professional-grade torque — enough to crush ice, pulverize seeds, and blend anything in under 30 seconds.</p>
+        <span class="section-note">From 100 to 24,000 RPM</span>
+      </div>
+    </section>
+
+    <!-- Section 2: Precision -->
+    <section class="scroll-section section-content align-left"
+             data-enter="35" data-leave="50" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">003 / Precision</span>
+        <h2 class="section-heading">Six Blades.<br>One Purpose.</h2>
+        <p class="section-body">Aircraft-grade stainless steel blades with laser-cut edges. Asymmetric geometry creates a vortex that pulls ingredients down and processes them uniformly.</p>
+        <span class="section-note">Aerospace-grade 304 steel</span>
+      </div>
+    </section>
+
+    <!-- Section 3: Technology -->
+    <section class="scroll-section section-content align-left"
+             data-enter="52" data-leave="66" data-animation="rotate-in">
+      <div class="section-inner">
+        <span class="section-label">004 / Technology</span>
+        <h2 class="section-heading">Whisper-Quiet<br>Intelligence</h2>
+        <p class="section-body">Acoustic enclosure reduces sound by 40dB. An embedded microprocessor monitors motor load in real time and adapts speed automatically for perfect results.</p>
+        <span class="section-note">Smart Adaptive Drive™</span>
+      </div>
+    </section>
+
+    <!-- Section 4: Stats -->
+    <section class="scroll-section section-stats"
+             data-enter="68" data-leave="82" data-animation="stagger-up">
+      <div class="stats-grid">
+        <div class="stat">
+          <div class="stat-row">
+            <span class="stat-number" data-value="2000" data-decimals="0">0</span>
+            <span class="stat-suffix">W</span>
+          </div>
+          <span class="stat-label">Peak Power</span>
+        </div>
+        <div class="stat">
+          <div class="stat-row">
+            <span class="stat-number" data-value="6" data-decimals="0">0</span>
+            <span class="stat-suffix">×</span>
+          </div>
+          <span class="stat-label">Blade Count</span>
+        </div>
+        <div class="stat">
+          <div class="stat-row">
+            <span class="stat-number" data-value="40" data-decimals="0">0</span>
+            <span class="stat-suffix">dB</span>
+          </div>
+          <span class="stat-label">Quieter</span>
+        </div>
+        <div class="stat">
+          <div class="stat-row">
+            <span class="stat-number" data-value="2" data-decimals="0">0</span>
+            <span class="stat-suffix">yr</span>
+          </div>
+          <span class="stat-label">Warranty</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: CTA -->
+    <section class="scroll-section section-cta align-left"
+             data-enter="84" data-leave="97" data-animation="clip-reveal" data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">005 / Yours</span>
+        <h2 class="section-heading cta-heading">Ready to<br>Blend?</h2>
+        <p class="section-body">Limited first run. Free shipping worldwide.<br>Ships within 3 business days.</p>
+        <a href="#" class="cta-button">Order Vortex &mdash; $349</a>
+      </div>
+    </section>
+
+  </div><!-- /scroll-container -->
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="contact-inner">
+      <span class="section-label">006 / Contact</span>
+      <h2 class="section-heading">Get In<br>Touch</h2>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-group">
+          <input type="text" class="form-input" placeholder="Enter your name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-input" placeholder="Enter your email" required />
+        </div>
+        <div class="form-group">
+          <input type="text" class="form-input" placeholder="Enter your subject" />
+        </div>
+        <div class="form-group">
+          <textarea class="form-input form-textarea" placeholder="Message" rows="5"></textarea>
+        </div>
+        <button type="submit" class="cta-button form-submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
